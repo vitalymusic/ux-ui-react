@@ -1,0 +1,26 @@
+header{
+    display: flex;
+    justify-content: space-around;
+    position: sticky;
+    top:0px;
+    z-index: 100;
+    background-color: antiquewhite;
+    box-shadow: 0px 10px 10px rgba(171, 170, 170, 0.421);
+    padding: 10px;
+}
+header h1,header h2{
+    margin:0px;
+    padding:0px;
+}
+
+.smallHeader{
+    transform: scale(0.7);
+}
+.logo{
+    width: 85px;
+}
+
+.rotate-center{-webkit-animation:rotate-center 5s linear infinite both;animation:rotate-center 5s linear infinite both}
+
+
+@-webkit-keyframes rotate-center{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}@keyframes rotate-center{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}

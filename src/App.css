@@ -1,0 +1,45 @@
+:root{
+  --main-color:#f41c1c;
+  font-size: 16pt;
+}
+
+
+*{
+  margin:0px;
+  padding:0px;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+h1,h2,h3{
+  margin:20px;
+  padding: 10px;
+  text-align: center;
+  color:var(--main-color)
+}
+
+button{
+  padding: 5px 10px;
+  border-radius: 5px;
+  border:none;
+  margin:10px;
+  cursor: pointer;
+  font-size: 1rem;
+  &:hover{
+    background-color: #d4d3d3;
+    transition: .3s;
+  }
+}
+
+
+.container{
+  margin-top: 50px !important;
+}
+
+
+.img-center{
+  display: block;
+  margin: auto;
+  border-radius: 8px;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+}
