@@ -1,7 +1,7 @@
 import reactIcon from './assets/react.svg';
 import './Header.css'
 
-function Header(){
+function Header({openDialog}){
    
 
 
@@ -12,7 +12,7 @@ function Header(){
                 <h1>Jauna React Lapa</h1>
                 <h2>Mācos React</h2>
             </div>
-            <button>Login</button>
+            <button onClick={openDialog}>Login</button>
            
         </header>
     )

@@ -5,13 +5,26 @@ import './App.css'
 import Conteiners from './Conteiners'
 import Footer from './Footer'
 import Imgtext from './ImgText'
+import Dialogs from './Dialogs'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
+  const [isOpen, setIsOpen] = useState(false);
+
+  const handleDialogOpen = ()=>{
+      setIsOpen(true)
+
+  }
+  const handleDialogClose = ()=>{
+      setIsOpen(false)
+  }
+
+
+
 
   return (
     <>
-      <Header />
+      <Header openDialog={handleDialogOpen} />
       <h1>Jauns virsraksts</h1>
       <img className='img-center' src="https://picsum.photos/400" alt="ok" />
 
@@ -33,6 +46,12 @@ function App() {
 
       </Conteiners>
       <Footer />
+
+
+      <Dialogs isOpen={isOpen} closeFunction={handleDialogClose}>
+
+
+      </Dialogs>
     </>
   )
 }
