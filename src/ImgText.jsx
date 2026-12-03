@@ -4,7 +4,8 @@ const style ={
         width:'300px',
         padding:'20px',
         borderRadius:'10px',
-        boxShadow:'0px 0px 10px black'
+        boxShadow:'0px 0px 10px black',
+        marginTop:'30px'
         },
     img:{
         width:'100%',
