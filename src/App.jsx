@@ -6,10 +6,14 @@ import Conteiners from './Conteiners'
 import Footer from './Footer'
 import Imgtext from './ImgText'
 import Dialogs from './Dialogs'
+import Loginform from './Loginform'
+import Regform from './Regform'
 
 function App() {
   const [count, setCount] = useState(0);
   const [isOpen, setIsOpen] = useState(false);
+  const [formType, setFormType] = useState('regform');
+
 
   const handleDialogOpen = ()=>{
       setIsOpen(true)
@@ -20,6 +24,15 @@ function App() {
   }
 
 
+  const showRegForm = (e)=>{
+    e.preventDefault();
+    setFormType('regform')
+  }
+
+  const showLoginForm = (e)=>{
+     e.preventDefault()
+    setFormType('loginform')
+  }
 
 
   return (
@@ -49,8 +62,11 @@ function App() {
 
 
       <Dialogs isOpen={isOpen} closeFunction={handleDialogClose}>
-
-
+          <div className='dialogButtons'>
+            <a href="#" onClick={showRegForm}>Registrācija</a>
+            <a href="#" onClick={showLoginForm}>Ielogoties</a>
+          </div>
+          {formType=='regform'?<Regform />:<Loginform /> }
       </Dialogs>
     </>
   )
